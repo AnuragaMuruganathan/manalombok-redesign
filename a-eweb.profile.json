@@ -1,0 +1,35 @@
+{
+  "site": "manalombok",
+  "originalUrl": "https://manalombok.com/",
+  "originalDomain": "manalombok.com",
+  "siteType": "multi-page",
+  "industry": "hotel-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Forum", "allowed": ["Forum"], "maxFamilies": 1 },
+  "colours": { "brand": ["#4A4E69", "#7BA181"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#33 Organic / Biomorphic",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid"],
+    "interaction": ["#73 Morphing UI"]
+  },
+  "notes": [
+    "User: grid/inter-element spacing must not exceed 5px; sections edge to edge.",
+    "User: no play/pause buttons, no slide numbers or counters.",
+    "User: Forum (logo font) for the whole site.",
+    "next.config images.unoptimized=true; images pre-resized to WebP widths in public/img."
+  ]
+}

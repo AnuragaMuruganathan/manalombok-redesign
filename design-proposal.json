@@ -1,0 +1,13 @@
+{
+  "site": "manalombok",
+  "industry": "hotel-yoga",
+  "style": { "primary": "#33 Organic / Biomorphic", "supporting": [], "layout": ["#62 Asymmetric Grid"], "interaction": ["#73 Morphing UI"] },
+  "fonts": ["Forum"],
+  "palette": ["#4A4E69", "#7BA181"],
+  "hero": "full-bleed crossfading garden and shala photos with the white spiral logo drawing itself in, one line and two buttons, no arrows or counters",
+  "sections": ["logo-spiral hero slideshow", "all-inclusive rate pebble card beside review scores", "4px asymmetric stay mosaic of five room types", "retreat switcher with egg-shaped morphing photo", "on-property quartet yoga spa restaurant cinema", "guest voices over aerial garden", "compact slate footer"],
+  "motifs": ["hand-drawn spiral from the Mana logo symbol", "stepping-stone pebble masks from the garden paths"],
+  "components": ["SpiralDraw", "PebbleMorphImage", "RetreatSwitcher", "RoomSwitcher", "ScheduleDayTabs", "TeacherSwitcher", "PriceTabs"],
+  "header": "sticky cream bar, logo left, menu with dropdowns, sage book button",
+  "footer": "single slate band, logo + links + contact in one row"
+}
